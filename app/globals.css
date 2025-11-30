@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+  border-radius: 2px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #dddddd;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #5c5c7b;
+  border-radius: 50px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #7878a3;
+}
+
+@layer utilities {
+  .input-class {
+    @apply text-[16px] placeholder:text-[16px] ;
+  }
+  .sheet-content button {
+    @apply focus:ring-0 focus-visible:ring-transparent ;
+}
+.text14_padding10 {
+    @apply text-[14px] ;
+  }
+   .flex-center {
+    @apply flex items-center justify-center;
+  }
+   .header-2 {
+    @apply text-[18px];
+  }
+   .home-header {
+    @apply flex ;
+
+  }
+  .total-balance {
+    @apply flex;
+}
+ .total-balance-chart {
+    @apply flex size-full ;
+ }
+  .total-balance-label {
+    @apply text-[14px];
+  }
+    .total-balance-amount {
+    @apply text-[24px] ;
+
+}
+.recent-transactions {
+    @apply flex;
+  }
+
+.view-all-btn {
+    @apply text-[14px] ;
+}
+
+  .recent-transactions-label {
+    @apply text-[20px];
+
+}
+
+.profile-banner {
+  @apply h-[120px] ;
+}
+
+.profile {
+@apply relative flex;
+}
+
+  .profile-img {
+    @apply flex size-[80px] rounded-full border-4  ;
+}
+  .profile-details {
+    @apply flex flex-col ;
+  } 
+.profile-name {
+    @apply text-[18px] ;
+}
+.profile-email {
+    @apply text-[14px] ;
+}
+.banks {
+    @apply flex flex-col ;
+}
+.my-banks {
+    @apply flex size-full ;
+}
+  .transactions {
+    @apply flex;
+
+}
+}
